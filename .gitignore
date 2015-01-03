@@ -1,0 +1,6 @@
+.env
+docker/
+docker-compose.yml
+.dockerignore
+*.log
+.DS_Store
