@@ -1,0 +1,23 @@
+/*=============================================
+Estilos del sistema de encuestas
+=============================================*/
+
+body{
+	background:#f4f6f9;
+}
+
+.navbar{
+	border-radius:0;
+}
+
+.opcion{
+	margin-bottom:8px;
+}
+
+.progress{
+	height:24px;
+}
+
+footer{
+	padding-bottom:30px;
+}
