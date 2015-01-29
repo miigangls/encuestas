@@ -109,11 +109,11 @@ require __DIR__.'/views/header.php';
 
 					<form method="post" action="encuesta.php?id=<?= $id ?>">
 
-						<?php foreach($opciones as $opcion): ?>
+						<?php foreach($opciones as $i => $opcion): ?>
 
 							<div class="radio">
 								<label>
-									<input type="radio" name="opcion" value="<?= $opcion['id'] ?>">
+									<input type="radio" name="opcion" value="<?= $opcion['id'] ?>" <?= $i === 0 ? 'checked' : '' ?> required>
 									<?= e($opcion['texto']) ?>
 								</label>
 							</div>
