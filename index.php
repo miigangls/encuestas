@@ -82,6 +82,7 @@ require __DIR__.'/views/header.php';
 				<a href="encuesta.php?id=<?= $encuesta['id'] ?>" class="list-group-item">
 					<h4 class="list-group-item-heading"><?= e($encuesta['pregunta']) ?></h4>
 					<p class="list-group-item-text text-muted">
+						Creada el <?= date('d/m/Y', strtotime($encuesta['creada'])) ?> ·
 						<?= $encuesta['total_votos'] ?> voto<?= $encuesta['total_votos'] == 1 ? '' : 's' ?>
 					</p>
 				</a>
