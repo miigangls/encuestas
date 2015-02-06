@@ -93,8 +93,20 @@ require __DIR__.'/views/header.php';
 							<span class="text-muted">(<?= $opcion['votos'] ?> votos)</span>
 						</p>
 
+						<?php
+
+							if($porc >= 50){
+								$claseBarra = 'progress-bar-success';
+							}elseif($porc >= 25){
+								$claseBarra = 'progress-bar-info';
+							}else{
+								$claseBarra = 'progress-bar-warning';
+							}
+
+						?>
+
 						<div class="progress">
-							<div class="progress-bar" style="width: <?= $porc ?>%">
+							<div class="progress-bar <?= $claseBarra ?>" style="width: <?= $porc ?>%">
 								<?= $porc ?>%
 							</div>
 						</div>
